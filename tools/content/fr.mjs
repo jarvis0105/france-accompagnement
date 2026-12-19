@@ -51,6 +51,8 @@ export default {
     notFoundTitle: "Cette page n'existe pas",
     notFoundText: "L'adresse est peut-être erronée ou la page a été déplacée.",
     backHome: "Retour à l'accueil",
+    photoCreditTitle: "Crédits photographiques",
+    photoCredit: "Photographies issues d'Unsplash, utilisées conformément à la licence Unsplash (unsplash.com/license). Les personnes représentées ne sont ni des clients ni des membres du cabinet.",
     step: "Étape",
     pickQuestion: "Une question avant de prendre rendez-vous ? Appelez le",
     svc: {

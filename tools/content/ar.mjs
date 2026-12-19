@@ -54,6 +54,8 @@ export default {
     notFoundTitle: "هذه الصفحة غير موجودة",
     notFoundText: "قد يكون العنوان غير صحيح أو أن الصفحة نُقلت.",
     backHome: "العودة إلى الصفحة الرئيسية",
+    photoCreditTitle: "حقوق الصور",
+    photoCredit: "الصور مأخوذة من موقع Unsplash وتُستخدم وفقًا لترخيص Unsplash (unsplash.com/license). والأشخاص الظاهرون فيها ليسوا عملاء ولا أعضاء في المكتب.",
     step: "المرحلة",
     pickQuestion: "لديكم سؤال قبل حجز موعد؟ اتصلوا على",
     svc: {

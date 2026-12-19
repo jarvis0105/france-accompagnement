@@ -53,6 +53,8 @@ export default {
     notFoundTitle: "This page does not exist",
     notFoundText: "The address may be incorrect or the page may have moved.",
     backHome: "Back to home page",
+    photoCreditTitle: "Photo credits",
+    photoCredit: "Photographs from Unsplash, used under the Unsplash License (unsplash.com/license). The people shown are neither clients nor members of the firm.",
     step: "Step",
     pickQuestion: "A question before booking? Call",
     svc: {

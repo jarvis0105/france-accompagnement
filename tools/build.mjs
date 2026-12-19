@@ -90,6 +90,26 @@ const icon = (name, cls = "") =>
   `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICON_PATHS[name]}</svg>`;
 
 
+/* ---------- Photographies (Unsplash, licence Unsplash — voir mentions légales) ---------- */
+const PHOTOS = {
+  "pont-paris": { w: 1600, h: 1132, alt: { fr: "Le pont Alexandre-III à Paris, au crépuscule", en: "The Pont Alexandre III in Paris at dusk", ar: "جسر ألكسندر الثالث في باريس عند الغروب" } },
+  signature: { w: 1600, h: 1068, alt: { fr: "Mains remplissant un document papier", en: "Hands filling in a paper document", ar: "يدان تملآن وثيقة ورقية" } },
+  dossier: { w: 1600, h: 1067, alt: { fr: "Formulaire de demande sur un porte-documents, à côté d'un ordinateur", en: "Application form on a clipboard next to a laptop", ar: "استمارة طلب على حامل أوراق بجانب حاسوب" } },
+  formulaires: { w: 1600, h: 918, alt: { fr: "Formulaires, calculatrice et téléphone sur un bureau", en: "Forms, calculator and phone on a desk", ar: "استمارات وآلة حاسبة وهاتف على مكتب" } },
+  appartement: { w: 1600, h: 1068, alt: { fr: "Salon lumineux d'un appartement", en: "Bright living room in a flat", ar: "غرفة جلوس مضيئة في شقة" } },
+  famille: { w: 1600, h: 1067, alt: { fr: "Une famille au bord de la mer, au coucher du soleil", en: "A family by the sea at sunset", ar: "عائلة على شاطئ البحر عند الغروب" } },
+  reunion: { w: 1600, h: 1067, alt: { fr: "Personnes échangeant autour d'une table de travail", en: "People talking around a work table", ar: "أشخاص يتحاورون حول طاولة عمل" } },
+  "bureau-notes": { w: 1600, h: 1067, alt: { fr: "Prise de notes sur un bureau, avec carnet et ordinateur", en: "Taking notes at a desk with a notebook and laptop", ar: "تدوين ملاحظات على مكتب مع دفتر وحاسوب" } },
+  bibliotheque: { w: 1600, h: 1067, alt: { fr: "Bibliothèque ancienne avec bustes en marbre", en: "Old library with marble busts", ar: "مكتبة عريقة بتماثيل نصفية من الرخام" } },
+  ecriture: { w: 1600, h: 1067, alt: { fr: "Rédaction d'un courrier à la main", en: "Writing a letter by hand", ar: "كتابة رسالة باليد" } },
+};
+const PAGE_PHOTO = { sejour: "dossier", naturalisation: "bibliotheque", regroupement: "famille", cafcpam: "formulaires", logement: "appartement", emploi: "reunion", traduction: "bureau-notes", about: "ecriture" };
+function photo(name, lang, { sizes = "(max-width: 60rem) 100vw, 50vw", eager = false, cls = "" } = {}) {
+  const ph = PHOTOS[name];
+  const base = `/assets/img/photos/${name}`;
+  return `<img${cls ? ` class="${cls}"` : ""} src="${base}-1600.webp" srcset="${base}-800.webp 800w, ${base}-1600.webp 1600w" sizes="${sizes}" width="${ph.w}" height="${ph.h}" alt="${esc(ph.alt[lang])}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+}
+
 /* ---------- Coordonnées factices (à remplacer) ---------- */
 function phoneLink(c, cls = "") {
   return `<a class="${cls}" href="tel:${SITE.phoneE164}"><span class="todo" dir="ltr">${SITE.phoneDisplay}</span></a>`;
@@ -243,12 +263,14 @@ function pageHero(lang, key, p, crumbs = []) {
   const u = CONTENT[lang].ui;
   const items = [`<li><a href="${path("home", lang)}">${u.home}</a></li>`, ...crumbs, `<li aria-current="page">${p.h1}</li>`];
   return `
-<div class="page-hero">
-  <div class="container">
-    <nav class="breadcrumb" aria-label="${esc(u.breadcrumb)}"><ol>${items.join("")}</ol></nav>
-    ${p.eyebrow ? `<p class="eyebrow">${p.eyebrow}</p>` : ""}
-    <h1>${p.h1}</h1>
-    ${p.lead ? `<p class="lead">${p.lead}</p>` : ""}
+<div class="page-hero${PAGE_PHOTO[key] ? " has-photo" : ""}">
+  <div class="container page-hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="${esc(u.breadcrumb)}"><ol>${items.join("")}</ol></nav>
+      <h1>${p.h1}</h1>
+      ${p.lead ? `<p class="lead">${p.lead}</p>` : ""}
+    </div>
+    ${PAGE_PHOTO[key] ? `<figure class="page-hero-photo">${photo(PAGE_PHOTO[key], lang, { eager: true, sizes: "(max-width: 52rem) 100vw, 40vw" })}</figure>` : ""}
   </div>
 </div>`;
 }
@@ -378,26 +400,31 @@ function renderHome(lang) {
   const langs = `<p class="trio"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p><p>${p.langText}</p><p><a class="link-arrow" href="${path("traduction", lang)}">${p.langLink}</a></p>`;
   const body = `
 <section class="hero">
-  <div class="container hero-grid">
+  <div class="hero-grid">
     <div class="hero-main">
       <p class="kicker">${p.eyebrow}</p>
       <h1>${p.h1}</h1>
       <p class="lead">${p.lead}</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="${path("rdv", lang)}">${u.ctaRdv}</a>
-        <a class="link-arrow" href="${path("tarifs", lang)}">${c.pages.tarifs.h1}</a>
+        <a class="link-arrow" href="#demarches">${p.ctaServices}</a>
       </div>
     </div>
-    <nav class="index" id="demarches" aria-labelledby="index-title">
-      <h2 id="index-title">${p.servicesTitle}</h2>
-      <ol>${index}
-      </ol>
-    </nav>
+    <figure class="hero-photo">${photo("pont-paris", lang, { eager: true, sizes: "(max-width: 60rem) 100vw, 50vw" })}</figure>
+  </div>
+</section>
+
+<section class="row row-index" id="demarches" aria-labelledby="index-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="index-title">${p.servicesTitle}</h2><p>${p.servicesText}</p></div>
+    <ol class="index">${index}
+    </ol>
   </div>
 </section>
 
 <section class="statement on-dark" aria-labelledby="free-title">
-  <div class="container statement-grid">
+  <figure class="statement-photo">${photo("signature", lang, { sizes: "(max-width: 52rem) 100vw, 50vw" })}</figure>
+  <div class="statement-text">
     <h2 id="free-title">${p.freeTitle}</h2>
     <p>${p.freeText}</p>
   </div>
@@ -405,7 +432,12 @@ function renderHome(lang) {
 ${row("steps-title", p.stepsTitle, "", steps)}
 ${row("scope-title", p.scopeTitle, p.scopeText, scope)}
 ${row("values-title", p.valuesTitle, "", values)}
-${row("lang-title", p.langTitle, "", langs)}`;
+<section class="row row-photo" aria-labelledby="lang-title">
+  <div class="container row-grid">
+    <figure class="row-figure">${photo("bureau-notes", lang, { sizes: "(max-width: 52rem) 100vw, 33vw" })}</figure>
+    <div class="row-body"><h2 id="lang-title">${p.langTitle}</h2>${langs}</div>
+  </div>
+</section>`;
   return layout(lang, "home", p, body);
 }
 function renderService(lang, key) {
@@ -600,6 +632,7 @@ ${pageHero(lang, key, p)}
     <p class="draft-banner">${c.ui.draftBanner}</p>
     ${c.ui.frenchPrevails ? `<p class="notice">${c.ui.frenchPrevails}</p>` : ""}
     ${p.body}
+    ${key === "mentions" ? `<h2>${c.ui.photoCreditTitle}</h2><p>${c.ui.photoCredit}</p>` : ""}
   </div>
 </section>`;
   return layout(lang, key, p, body, { cta: false });

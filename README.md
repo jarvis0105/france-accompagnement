@@ -16,6 +16,7 @@ assets/css/style.css      Feuille de style unique (propriétés logiques → LTR
 assets/js/main.js         Menu mobile + envoi AJAX des formulaires (Web3Forms)
 assets/fonts/             Polices auto-hébergées (Newsreader, IBM Plex Sans / Plex Sans Arabic, Noto Naskh Arabic — licence SIL OFL)
 assets/img/               Favicon SVG, icône Apple
+assets/img/photos/        Photographies Unsplash (licence Unsplash), en WebP 800 et 1600 px
 favicon.ico, robots.txt, sitemap.xml (avec alternatives hreflang), vercel.json
 tools/config.mjs          Paramètres globaux (domaine, téléphone, clé Web3Forms)
 tools/content/{fr,en,ar}.mjs  Tous les textes, par langue
@@ -52,6 +53,7 @@ grep -rn 'class="todo' --include=*.html . | wc -l
 - **Présentation du ou des fondateurs** (page Qui sommes-nous).
 - **Textes juridiques** (mentions légales, confidentialité, CGV) : modèles à **compléter et faire valider par un professionnel du droit** — notamment médiateur de la consommation, durées de conservation, sous-traitants, transferts hors UE, formulaire de rétractation.
 - **Relecture des traductions** arabe et anglaise par un professionnel.
+- **Photographies** : issues d'Unsplash (licence Unsplash, usage commercial autorisé, crédit facultatif — un crédit figure dans les mentions légales). À remplacer idéalement par des photos propres au cabinet (locaux, documents), sans montrer de personnes présentées comme clients.
 - Évolution prévue : espace de dépôt sécurisé de documents (non inclus dans cette version).
 
 ## Déploiement sur Vercel
