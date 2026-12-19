@@ -20,7 +20,7 @@
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/style.css">
   <script src="/assets/js/main.js" defer></script>
 </head>
@@ -31,33 +31,27 @@
   <div class="container"><p><strong>Service privé, indépendant de l'administration.</strong> Les démarches officielles sont gratuites sur les sites de l'État (ex. <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener">administration-etrangers-en-france.interieur.gouv.fr</a>).</p></div>
 </div>
 <header class="site-header">
-  <div class="header-top">
-    <div class="container">
-      <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France Accompagnement</span><span class="wordmark-tag">Assistance administrative</span></a>
-      <div class="header-actions">
-        <a class="pill" href="tel:+33199000000"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a11 11 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a>
-        <a class="pill pill-gold" href="/rendez-vous">Prendre rendez-vous</a>
-      </div>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
-    </div>
-  </div>
-  <div class="header-nav on-dark" id="primary-nav">
-    <nav class="container" aria-label="Navigation principale">
-      <ul class="nav-list">
-        <li><details class="nav-services"><summary>Démarches</summary><ul><li><a href="/sejour-en-france">Séjour en France</a></li><li><a href="/naturalisation">Naturalisation</a></li><li><a href="/regroupement-familial">Regroupement familial</a></li><li><a href="/caf-cpam" aria-current="page">CAF et CPAM</a></li><li><a href="/logement">Logement</a></li><li><a href="/emploi-integration">Emploi et intégration</a></li><li><a href="/traduction-interpretariat">Traduction et interprétariat</a></li></ul></details></li>
-        <li><a href="/tarifs">Nos tarifs</a></li>
-        <li><a href="/qui-sommes-nous">Qui sommes-nous</a></li>
-        <li><a href="/rendez-vous">Prendre rendez-vous</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
+  <div class="container header-inner">
+    <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">Assistance administrative</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu<span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    <div class="primary-nav" id="primary-nav">
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><details class="nav-services"><summary>Démarches</summary><ul><li><a href="/sejour-en-france">Séjour en France</a></li><li><a href="/naturalisation">Naturalisation</a></li><li><a href="/regroupement-familial">Regroupement familial</a></li><li><a href="/caf-cpam" aria-current="page">CAF et CPAM</a></li><li><a href="/logement">Logement</a></li><li><a href="/emploi-integration">Emploi et intégration</a></li><li><a href="/traduction-interpretariat">Traduction et interprétariat</a></li></ul></details></li>
+          <li><a href="/tarifs">Nos tarifs</a></li>
+          <li><a href="/qui-sommes-nous">Qui sommes-nous</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
       <ul class="lang-switch" aria-label="Choisir la langue"><li><a href="/caf-cpam" hreflang="fr" lang="fr" aria-label="Français" aria-current="true">FR</a></li><li><a href="/ar/caf-cpam" hreflang="ar" lang="ar" aria-label="العربية">عربي</a></li><li><a href="/en/caf-cpam" hreflang="en" lang="en" aria-label="English">EN</a></li></ul>
-    </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="/rendez-vous">Prendre rendez-vous</a>
+    </div>
   </div>
 </header>
 <main id="contenu" tabindex="-1">
 
 
-<div class="page-hero on-dark">
+<div class="page-hero">
   <div class="container">
     <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="/">Accueil</a></li><li><a href="/#demarches">Démarches</a></li><li aria-current="page">CAF et CPAM</li></ol></nav>
     
@@ -106,21 +100,24 @@
 </div>
 </main>
 
-<section class="cta-band" aria-labelledby="cta-title">
+<section class="cta-band on-dark" aria-labelledby="cta-title">
   <div class="container">
-    <div><h2 id="cta-title">Parlons de votre démarche</h2><p>Décrivez votre situation : nous vous indiquons si et comment nous pouvons vous aider.</p></div>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="/rendez-vous">Prendre rendez-vous</a>
-      <a class="btn btn-outline" href="/contact">Nous écrire</a>
+    <h2 id="cta-title">Parlons de votre démarche</h2>
+    <div>
+      <p>Décrivez votre situation : nous vous indiquons si et comment nous pouvons vous aider.</p>
+      <div class="btn-row">
+        <a class="btn btn-light" href="/rendez-vous">Prendre rendez-vous</a>
+        <a class="link-arrow" href="/contact">Nous écrire</a>
+      </div>
     </div>
   </div>
 </section>
 
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France Accompagnement</span><span class="wordmark-tag">Assistance administrative</span></a>
+        <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">Assistance administrative</span></a>
         <p>Vos démarches en France, notre accompagnement à chaque étape</p>
         <div class="contact-methods">
           <div class="contact-line"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a11 11 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><a class="" href="tel:+33199000000"><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a></div>

@@ -14,7 +14,7 @@ ar/*.html                 Pages arabes (lang="ar" dir="rtl")
 404.html                  Page d'erreur trilingue
 assets/css/style.css      Feuille de style unique (propriétés logiques → LTR et RTL)
 assets/js/main.js         Menu mobile + envoi AJAX des formulaires (Web3Forms)
-assets/fonts/             Polices auto-hébergées (EB Garamond, Source Sans 3, Noto Naskh/Sans Arabic — licence SIL OFL)
+assets/fonts/             Polices auto-hébergées (Newsreader, IBM Plex Sans / Plex Sans Arabic, Noto Naskh Arabic — licence SIL OFL)
 assets/img/               Favicon SVG, icône Apple
 favicon.ico, robots.txt, sitemap.xml (avec alternatives hreflang), vercel.json
 tools/config.mjs          Paramètres globaux (domaine, téléphone, clé Web3Forms)

@@ -51,6 +51,7 @@ export default {
     notFoundTitle: "Cette page n'existe pas",
     notFoundText: "L'adresse est peut-être erronée ou la page a été déplacée.",
     backHome: "Retour à l'accueil",
+    step: "Étape",
     pickQuestion: "Une question avant de prendre rendez-vous ? Appelez le",
     svc: {
       audience: "À qui s'adresse cet accompagnement ?",
@@ -487,7 +488,7 @@ export default {
 <h2>Assurance professionnelle</h2>
 <p>${todo("Assureur et couverture géographique de l'assurance responsabilité civile professionnelle, si applicable")}</p>
 <h2>Propriété intellectuelle</h2>
-<p>Les textes, la mise en page et les éléments graphiques de ce site sont protégés. Toute reproduction sans autorisation est interdite. Les polices de caractères utilisées (Source Serif 4, Source Sans 3, Noto Naskh Arabic, Noto Sans Arabic) sont distribuées sous licence SIL Open Font License 1.1.</p>
+<p>Les textes, la mise en page et les éléments graphiques de ce site sont protégés. Toute reproduction sans autorisation est interdite. Les polices de caractères utilisées (Newsreader, IBM Plex Sans, IBM Plex Sans Arabic, Noto Naskh Arabic) sont distribuées sous licence SIL Open Font License 1.1.</p>
 <h2>Responsabilité</h2>
 <p>Les informations publiées sur ce site sont générales et peuvent évoluer. Elles ne remplacent ni les informations des sites officiels, ni un conseil juridique personnalisé.</p>
 <h2>Liens externes</h2>

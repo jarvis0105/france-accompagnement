@@ -20,7 +20,7 @@
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/noto-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/style.css">
   <script src="/assets/js/main.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"France Accompagnement","slogan":"إجراءاتكم في فرنسا، ومرافقتنا لكم في كل خطوة","description":"مكتب خاص للمساعدة الإدارية للأجانب في فرنسا: إعداد الملفات، المنصات الإلكترونية، المواعيد، المراسلات. بالفرنسية والعربية والإنجليزية.","url":"https://domaine-a-definir.example/ar","inLanguage":"ar","availableLanguage":["fr","ar","en"],"areaServed":{"@type":"Country","name":"France"},"knowsAbout":["الإقامة في فرنسا","التجنّس","لمّ الشمل العائلي","المنح العائلية والتأمين الصحي","السكن","العمل والاندماج","الترجمة التحريرية والشفوية"]}</script>
@@ -32,156 +32,129 @@
   <div class="container"><p><strong>خدمة خاصة مستقلة عن الإدارة.</strong> الإجراءات الرسمية مجانية على المواقع الحكومية (مثل <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener" dir="ltr">administration-etrangers-en-france.interieur.gouv.fr</a>).</p></div>
 </div>
 <header class="site-header">
-  <div class="header-top">
-    <div class="container">
-      <a class="wordmark " href="/ar" aria-label="France Accompagnement — الرئيسية"><span class="wordmark-name">France Accompagnement</span><span class="wordmark-tag">مساعدة إدارية</span></a>
-      <div class="header-actions">
-        <a class="pill" href="tel:+33199000000"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a11 11 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a>
-        <a class="pill pill-gold" href="/ar/appointment">حجز موعد</a>
-      </div>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>القائمة</button>
-    </div>
-  </div>
-  <div class="header-nav on-dark" id="primary-nav">
-    <nav class="container" aria-label="القائمة الرئيسية">
-      <ul class="nav-list">
-        <li><details class="nav-services"><summary>الإجراءات</summary><ul><li><a href="/ar/residence-permits">الإقامة في فرنسا</a></li><li><a href="/ar/naturalisation">التجنّس</a></li><li><a href="/ar/family-reunification">لمّ الشمل العائلي</a></li><li><a href="/ar/caf-cpam">المنح العائلية والتأمين الصحي</a></li><li><a href="/ar/housing">السكن</a></li><li><a href="/ar/employment-integration">العمل والاندماج</a></li><li><a href="/ar/translation-interpreting">الترجمة التحريرية والشفوية</a></li></ul></details></li>
-        <li><a href="/ar/pricing">أسعارنا</a></li>
-        <li><a href="/ar/about">من نحن</a></li>
-        <li><a href="/ar/appointment">حجز موعد</a></li>
-        <li><a href="/ar/contact">اتصل بنا</a></li>
-      </ul>
+  <div class="container header-inner">
+    <a class="wordmark " href="/ar" aria-label="France Accompagnement — الرئيسية"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">مساعدة إدارية</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">القائمة<span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    <div class="primary-nav" id="primary-nav">
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav-list">
+          <li><details class="nav-services"><summary>الإجراءات</summary><ul><li><a href="/ar/residence-permits">الإقامة في فرنسا</a></li><li><a href="/ar/naturalisation">التجنّس</a></li><li><a href="/ar/family-reunification">لمّ الشمل العائلي</a></li><li><a href="/ar/caf-cpam">المنح العائلية والتأمين الصحي</a></li><li><a href="/ar/housing">السكن</a></li><li><a href="/ar/employment-integration">العمل والاندماج</a></li><li><a href="/ar/translation-interpreting">الترجمة التحريرية والشفوية</a></li></ul></details></li>
+          <li><a href="/ar/pricing">أسعارنا</a></li>
+          <li><a href="/ar/about">من نحن</a></li>
+          <li><a href="/ar/contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
       <ul class="lang-switch" aria-label="اختيار اللغة"><li><a href="/" hreflang="fr" lang="fr" aria-label="Français">FR</a></li><li><a href="/ar" hreflang="ar" lang="ar" aria-label="العربية" aria-current="true">عربي</a></li><li><a href="/en" hreflang="en" lang="en" aria-label="English">EN</a></li></ul>
-    </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="/ar/appointment">حجز موعد</a>
+    </div>
   </div>
 </header>
 <main id="contenu" tabindex="-1">
 
-<section class="hero on-dark">
-  <div class="container">
-    <p class="overline">مساعدة إدارية خاصة</p>
-    <h1>إجراءاتكم في فرنسا<span class="accent">ومرافقتنا لكم في كل خطوة</span></h1>
-    <p class="lead">بطاقة الإقامة، التجنّس، لمّ الشمل العائلي، المنح العائلية، التأمين الصحي، السكن: نساعدكم على فهم المطلوب، وتكوين ملف كامل، واستخدام المنصات الإلكترونية، بالفرنسية أو العربية أو الإنجليزية.</p>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="/ar/appointment">حجز موعد</a>
-      <a class="btn btn-outline" href="#demarches">عرض الإجراءات</a>
-    </div>
-    <p class="langs"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p>
-  </div>
-</section>
-
-<div class="picker-wrap" id="demarches">
-  <div class="container">
-    <section class="picker" aria-labelledby="services-title">
-      <div class="picker-head">
-        <h2 id="services-title">الإجراءات التي نرافقكم فيها</h2>
-        <p>توضّح كل صفحة الفئة المعنية بالمرافقة، وما نقوم به، وما يعود إلى مهنيين آخرين.</p>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-main">
+      <p class="kicker">مساعدة إدارية خاصة</p>
+      <h1>إجراءاتكم في فرنسا، ومرافقتنا لكم في كل خطوة</h1>
+      <p class="lead">بطاقة الإقامة، التجنّس، لمّ الشمل العائلي، المنح العائلية، التأمين الصحي، السكن: نساعدكم على فهم المطلوب، وتكوين ملف كامل، واستخدام المنصات الإلكترونية، بالفرنسية أو العربية أو الإنجليزية.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/ar/appointment">حجز موعد</a>
+        <a class="link-arrow" href="/ar/pricing">أسعارنا</a>
       </div>
-      <ul class="picker-grid">
-        <li><a class="tile" href="/ar/residence-permits">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13h3"/></svg>
-          <span class="tile-title">الإقامة في فرنسا</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">الطلب الأول، التجديد، تغيير الوضعية: إعداد الملف وإيداعه.</span>
-        </a></li>
-        <li><a class="tile" href="/ar/naturalisation">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9.5" r="5.5"/><path d="M9 14.2 7.5 21l4.5-2.4L16.5 21 15 14.2"/><path d="m9.8 9.6 1.6 1.6 2.9-3"/></svg>
-          <span class="tile-title">التجنّس</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">إعداد منهجي لملف التجنّس بمرسوم والمساعدة على إيداعه إلكترونيًا.</span>
-        </a></li>
-        <li><a class="tile" href="/ar/family-reunification">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="7.5" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M3.5 19c.4-3.4 2.2-5.3 4.5-5.3s4.1 1.9 4.5 5.3M13 19c.3-2.6 1.6-4.1 3.5-4.1s3.2 1.5 3.5 4.1"/></svg>
-          <span class="tile-title">لمّ الشمل العائلي</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">إعداد الملف لاستقدام الزوج أو الزوجة والأبناء القاصرين.</span>
-        </a></li>
-        <li><a class="tile" href="/ar/caf-cpam">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6l-7-3Z"/><path d="M12 9v6M9 12h6"/></svg>
-          <span class="tile-title">المنح العائلية والتأمين الصحي</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">فتح الحقوق، الحسابات الإلكترونية، التصريحات والمراسلات لدى CAF والتأمين الصحي.</span>
-        </a></li>
-        <li><a class="tile" href="/ar/housing">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.5 11 8.5-7 8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
-          <span class="tile-title">السكن</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">طلب السكن الاجتماعي، ملف الإيجار، وطلب منحة السكن.</span>
-        </a></li>
-        <li><a class="tile" href="/ar/employment-integration">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="12.5" rx="1.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg>
-          <span class="tile-title">العمل والاندماج</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">France Travail، عقد الاندماج الجمهوري، معادلة الشهادات الأجنبية.</span>
-        </a></li>
-        <li><a class="tile" href="/ar/translation-interpreting">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h9v7H8l-3 2.5V12H4z"/><path d="M11 15h5l3 2.5V15h1V8h-4"/><path d="M6.5 8.5h4"/></svg>
-          <span class="tile-title">الترجمة التحريرية والشفوية</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">التوجيه إلى مترجم محلَّف لترجمة وثائقكم الرسمية.</span>
-        </a></li>
-      </ul>
-      <p class="picker-foot">لديكم سؤال قبل حجز موعد؟ اتصلوا على <a href="tel:+33199000000"><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a></p>
-    </section>
-  </div>
-</div>
-
-<section class="section" aria-labelledby="steps-title">
-  <div class="container">
-    <div class="section-title"><h2 id="steps-title">مرافقة على أربع مراحل</h2></div>
-    <ol class="steps"><li><h3>اللقاء الأول</h3><p>نستعرض وضعكم والإجراء المعني.</p></li><li><h3>قائمة الوثائق</h3><p>تتسلّمون قائمة واضحة مبنية على المصادر الرسمية.</p></li><li><h3>التدقيق</h3><p>نراجع وثائقكم ونشير إلى ما ينقصها.</p></li><li><h3>الإيداع والمتابعة</h3><p>نساعدكم على الإيداع الإلكتروني ومتابعة سير الطلب.</p></li></ol>
+    </div>
+    <nav class="index" id="demarches" aria-labelledby="index-title">
+      <h2 id="index-title">الإجراءات التي نرافقكم فيها</h2>
+      <ol>
+          <li><a href="/ar/residence-permits">
+            <span class="index-num">01</span>
+            <span class="index-body"><span class="index-title">الإقامة في فرنسا</span><span class="index-text">الطلب الأول، التجديد، تغيير الوضعية: إعداد الملف وإيداعه.</span></span>
+          </a></li>
+          <li><a href="/ar/naturalisation">
+            <span class="index-num">02</span>
+            <span class="index-body"><span class="index-title">التجنّس</span><span class="index-text">إعداد منهجي لملف التجنّس بمرسوم والمساعدة على إيداعه إلكترونيًا.</span></span>
+          </a></li>
+          <li><a href="/ar/family-reunification">
+            <span class="index-num">03</span>
+            <span class="index-body"><span class="index-title">لمّ الشمل العائلي</span><span class="index-text">إعداد الملف لاستقدام الزوج أو الزوجة والأبناء القاصرين.</span></span>
+          </a></li>
+          <li><a href="/ar/caf-cpam">
+            <span class="index-num">04</span>
+            <span class="index-body"><span class="index-title">المنح العائلية والتأمين الصحي</span><span class="index-text">فتح الحقوق، الحسابات الإلكترونية، التصريحات والمراسلات لدى CAF والتأمين الصحي.</span></span>
+          </a></li>
+          <li><a href="/ar/housing">
+            <span class="index-num">05</span>
+            <span class="index-body"><span class="index-title">السكن</span><span class="index-text">طلب السكن الاجتماعي، ملف الإيجار، وطلب منحة السكن.</span></span>
+          </a></li>
+          <li><a href="/ar/employment-integration">
+            <span class="index-num">06</span>
+            <span class="index-body"><span class="index-title">العمل والاندماج</span><span class="index-text">France Travail، عقد الاندماج الجمهوري، معادلة الشهادات الأجنبية.</span></span>
+          </a></li>
+          <li><a href="/ar/translation-interpreting">
+            <span class="index-num">07</span>
+            <span class="index-body"><span class="index-title">الترجمة التحريرية والشفوية</span><span class="index-text">التوجيه إلى مترجم محلَّف لترجمة وثائقكم الرسمية.</span></span>
+          </a></li>
+      </ol>
+    </nav>
   </div>
 </section>
 
-<section class="section section-navy on-dark" aria-labelledby="scope-title">
-  <div class="container">
-    <div class="section-title">
-      <p class="label">إطار واضح</p>
-      <h2 id="scope-title">مساعدة إدارية، لا أكثر ولا أقل</h2>
-      <p>نساعدكم على إنجاز إجراءاتكم، ولا نحلّ محلّكم ولا محلّ الإدارة ولا محلّ المحامي.</p>
-    </div>
-    <div class="scope">
-      <div><h3>ما نقوم به</h3><ul class="rule-list"><li>إعداد الملفات والتحقق منها</li><li>المساعدة على استخدام المنصات الإلكترونية (<bdi>ANEF، CAF، ameli، France Travail</bdi>…)</li><li>حجز المواعيد لدى المصالح المعنية</li><li>تحرير المراسلات الإدارية</li><li>شرح المراحل كما تصفها الإدارة</li></ul></div>
-      <div><h3>ما لا نقوم به</h3><ul class="rule-list is-no"><li>الاستشارة القانونية، وهي حكر على المحامين والمهن المرخّص لها</li><li>التمثيل أمام الإدارة أو المحاكم</li><li>ضمان الحصول على بطاقة إقامة أو جنسية أو منحة</li><li>التدخّل «لتسريع» ملف ما</li><li>الترجمة المحلَّفة، التي يتولاها مترجم محلَّف</li></ul></div>
-    </div>
-    <div class="free-note"><p><strong>الإجراءات الرسمية مجانية</strong>الخدمات الإلكترونية للدولة متاحة مجانًا، لا سيما على <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener" dir="ltr">administration-etrangers-en-france.interieur.gouv.fr</a> و<a href="https://www.service-public.fr" rel="noopener" dir="ltr">service-public.fr</a>. وأتعابنا مقابلُ وقت المرافقة فقط. أما الرسوم أو الطوابع الجبائية المحتملة فتحدّدها الدولة، وهي مستقلة عن أتعابنا.</p></div>
+<section class="statement on-dark" aria-labelledby="free-title">
+  <div class="container statement-grid">
+    <h2 id="free-title">الإجراءات الرسمية مجانية</h2>
+    <p>الخدمات الإلكترونية للدولة متاحة مجانًا، لا سيما على <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener" dir="ltr">administration-etrangers-en-france.interieur.gouv.fr</a> و<a href="https://www.service-public.fr" rel="noopener" dir="ltr">service-public.fr</a>. وأتعابنا مقابلُ وقت المرافقة فقط. أما الرسوم أو الطوابع الجبائية المحتملة فتحدّدها الدولة، وهي مستقلة عن أتعابنا.</p>
   </div>
 </section>
 
-<section class="section" aria-labelledby="values-title">
-  <div class="container">
-    <div class="section-title"><p class="label">التزاماتنا</p><h2 id="values-title">المبادئ التي توجّه عملنا</h2></div>
-    <div class="values"><article><h3>السرّية</h3><p>نتعامل مع معلوماتكم بتكتّم، ولا نستخدمها إلا لمعالجة طلبكم.</p></article><article><h3>الشفافية</h3><p>نعرض مضمون كل خدمة وسعرها قبل أي التزام.</p></article><article><h3>الوضوح</h3><p>نشرح كل مرحلة لتبقوا متحكّمين في ملفكم.</p></article><article><h3>النزاهة</h3><p>القرار يعود دائمًا إلى الإدارة: لا نَعِد بأي نتيجة.</p></article></div>
+<section class="row" aria-labelledby="steps-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="steps-title">مرافقة على أربع مراحل</h2></div>
+    <div class="row-body"><ol class="steps"><li><span class="step-label">المرحلة 1</span><h3>اللقاء الأول</h3><p>نستعرض وضعكم والإجراء المعني.</p></li><li><span class="step-label">المرحلة 2</span><h3>قائمة الوثائق</h3><p>تتسلّمون قائمة واضحة مبنية على المصادر الرسمية.</p></li><li><span class="step-label">المرحلة 3</span><h3>التدقيق</h3><p>نراجع وثائقكم ونشير إلى ما ينقصها.</p></li><li><span class="step-label">المرحلة 4</span><h3>الإيداع والمتابعة</h3><p>نساعدكم على الإيداع الإلكتروني ومتابعة سير الطلب.</p></li></ol></div>
   </div>
 </section>
 
-<section class="section section-grey" aria-labelledby="lang-title">
-  <div class="container lang-band">
-    <p class="trio" aria-hidden="true"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p>
-    <div>
-      <h2 id="lang-title">مرافقة بلغتكم</h2>
-      <p>نتواصل معكم بالفرنسية أو العربية أو الإنجليزية. وعندما تحتاج وثائق إلى ترجمة رسمية، نوجّهكم إلى مترجم محلَّف.</p>
-      <p><a href="/ar/translation-interpreting">الترجمة التحريرية والشفوية</a></p>
-    </div>
+<section class="row" aria-labelledby="scope-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="scope-title">مساعدة إدارية، لا أكثر ولا أقل</h2><p>نساعدكم على إنجاز إجراءاتكم، ولا نحلّ محلّكم ولا محلّ الإدارة ولا محلّ المحامي.</p></div>
+    <div class="row-body"><div class="scope">
+        <div><h3 class="col-label">ما نقوم به</h3><ul class="rule-list"><li>إعداد الملفات والتحقق منها</li><li>المساعدة على استخدام المنصات الإلكترونية (<bdi>ANEF، CAF، ameli، France Travail</bdi>…)</li><li>حجز المواعيد لدى المصالح المعنية</li><li>تحرير المراسلات الإدارية</li><li>شرح المراحل كما تصفها الإدارة</li></ul></div>
+        <div><h3 class="col-label">ما لا نقوم به</h3><ul class="rule-list is-no"><li>الاستشارة القانونية، وهي حكر على المحامين والمهن المرخّص لها</li><li>التمثيل أمام الإدارة أو المحاكم</li><li>ضمان الحصول على بطاقة إقامة أو جنسية أو منحة</li><li>التدخّل «لتسريع» ملف ما</li><li>الترجمة المحلَّفة، التي يتولاها مترجم محلَّف</li></ul></div>
+      </div></div>
+  </div>
+</section>
+
+<section class="row" aria-labelledby="values-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="values-title">المبادئ التي توجّه عملنا</h2></div>
+    <div class="row-body"><dl class="values"><div><dt>السرّية</dt><dd>نتعامل مع معلوماتكم بتكتّم، ولا نستخدمها إلا لمعالجة طلبكم.</dd></div><div><dt>الشفافية</dt><dd>نعرض مضمون كل خدمة وسعرها قبل أي التزام.</dd></div><div><dt>الوضوح</dt><dd>نشرح كل مرحلة لتبقوا متحكّمين في ملفكم.</dd></div><div><dt>النزاهة</dt><dd>القرار يعود دائمًا إلى الإدارة: لا نَعِد بأي نتيجة.</dd></div></dl></div>
+  </div>
+</section>
+
+<section class="row" aria-labelledby="lang-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="lang-title">مرافقة بلغتكم</h2></div>
+    <div class="row-body"><p class="trio"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p><p>نتواصل معكم بالفرنسية أو العربية أو الإنجليزية. وعندما تحتاج وثائق إلى ترجمة رسمية، نوجّهكم إلى مترجم محلَّف.</p><p><a class="link-arrow" href="/ar/translation-interpreting">الترجمة التحريرية والشفوية</a></p></div>
   </div>
 </section>
 </main>
 
-<section class="cta-band" aria-labelledby="cta-title">
+<section class="cta-band on-dark" aria-labelledby="cta-title">
   <div class="container">
-    <div><h2 id="cta-title">لنتحدّث عن إجراءاتكم</h2><p>صِفوا لنا وضعكم، وسنخبركم إن كان بإمكاننا مساعدتكم وكيف.</p></div>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="/ar/appointment">حجز موعد</a>
-      <a class="btn btn-outline" href="/ar/contact">راسلونا</a>
+    <h2 id="cta-title">لنتحدّث عن إجراءاتكم</h2>
+    <div>
+      <p>صِفوا لنا وضعكم، وسنخبركم إن كان بإمكاننا مساعدتكم وكيف.</p>
+      <div class="btn-row">
+        <a class="btn btn-light" href="/ar/appointment">حجز موعد</a>
+        <a class="link-arrow" href="/ar/contact">راسلونا</a>
+      </div>
     </div>
   </div>
 </section>
 
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="wordmark " href="/ar" aria-label="France Accompagnement — الرئيسية"><span class="wordmark-name">France Accompagnement</span><span class="wordmark-tag">مساعدة إدارية</span></a>
+        <a class="wordmark " href="/ar" aria-label="France Accompagnement — الرئيسية"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">مساعدة إدارية</span></a>
         <p>إجراءاتكم في فرنسا، ومرافقتنا لكم في كل خطوة</p>
         <div class="contact-methods">
           <div class="contact-line"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a11 11 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><a class="" href="tel:+33199000000"><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a></div>

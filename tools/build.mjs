@@ -120,7 +120,7 @@ function head(lang, key, meta) {
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/${lang === "ar" ? "noto-sans-arabic-arabic-400-normal" : "source-sans-3-latin-400-normal"}.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/${lang === "ar" ? "ibm-plex-sans-arabic-arabic-400-normal" : "ibm-plex-sans-latin-400-normal"}.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/style.css">
   <script src="/assets/js/main.js" defer></script>${jsonld}
 </head>`;
@@ -144,7 +144,7 @@ function structuredData(lang) {
   return `\n  <script type="application/ld+json">${JSON.stringify(data)}</script>`;
 }
 
-const wordmark = (lang, u, cls = "") => `<a class="wordmark ${cls}" href="${path("home", lang)}" aria-label="${esc(SITE.name)} — ${esc(u.home)}"><span class="wordmark-name">${SITE.name}</span><span class="wordmark-tag">${u.brandTag}</span></a>`;
+const wordmark = (lang, u, cls = "") => `<a class="wordmark ${cls}" href="${path("home", lang)}" aria-label="${esc(SITE.name)} — ${esc(u.home)}"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">${u.brandTag}</span></a>`;
 const LANG_SHORT = { fr: "FR", ar: "عربي", en: "EN" };
 
 function header(lang, key) {
@@ -162,37 +162,30 @@ function header(lang, key) {
   <div class="container"><p>${u.privateNotice}</p></div>
 </div>
 <header class="site-header">
-  <div class="header-top">
-    <div class="container">
-      ${wordmark(lang, u)}
-      <div class="header-actions">
-        <a class="pill" href="tel:${SITE.phoneE164}">${icon("phone")}<span class="todo" dir="ltr">${SITE.phoneDisplay}</span></a>
-        <a class="pill pill-gold" href="${path("rdv", lang)}">${u.ctaRdv}</a>
-      </div>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>${u.menu}</button>
-    </div>
-  </div>
-  <div class="header-nav on-dark" id="primary-nav">
-    <nav class="container" aria-label="${esc(u.navLabel)}">
-      <ul class="nav-list">
-        <li><details class="nav-services"><summary>${u.navServices}</summary><ul>${serviceItems}</ul></details></li>
-        <li><a href="${path("tarifs", lang)}"${cur("tarifs")}>${c.pages.tarifs.h1}</a></li>
-        <li><a href="${path("about", lang)}"${cur("about")}>${c.pages.about.h1}</a></li>
-        <li><a href="${path("rdv", lang)}"${cur("rdv")}>${c.pages.rdv.h1}</a></li>
-        <li><a href="${path("contact", lang)}"${cur("contact")}>${c.pages.contact.h1}</a></li>
-      </ul>
+  <div class="container header-inner">
+    ${wordmark(lang, u)}
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">${u.menu}<span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    <div class="primary-nav" id="primary-nav">
+      <nav aria-label="${esc(u.navLabel)}">
+        <ul class="nav-list">
+          <li><details class="nav-services"><summary>${u.navServices}</summary><ul>${serviceItems}</ul></details></li>
+          <li><a href="${path("tarifs", lang)}"${cur("tarifs")}>${c.pages.tarifs.h1}</a></li>
+          <li><a href="${path("about", lang)}"${cur("about")}>${c.pages.about.h1}</a></li>
+          <li><a href="${path("contact", lang)}"${cur("contact")}>${c.pages.contact.h1}</a></li>
+        </ul>
+      </nav>
       <ul class="lang-switch" aria-label="${esc(u.langLabel)}">${langLinks}</ul>
-    </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="${path("rdv", lang)}">${u.ctaRdv}</a>
+    </div>
   </div>
 </header>`;
 }
-
 function footer(lang) {
   const c = CONTENT[lang];
   const u = c.ui;
   const year = new Date().getFullYear();
   return `
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
@@ -233,22 +226,24 @@ function footer(lang) {
 function ctaBand(lang) {
   const u = CONTENT[lang].ui;
   return `
-<section class="cta-band" aria-labelledby="cta-title">
+<section class="cta-band on-dark" aria-labelledby="cta-title">
   <div class="container">
-    <div><h2 id="cta-title">${u.ctaTitle}</h2><p>${u.ctaText}</p></div>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="${path("rdv", lang)}">${u.ctaRdv}</a>
-      <a class="btn btn-outline" href="${path("contact", lang)}">${u.ctaContact}</a>
+    <h2 id="cta-title">${u.ctaTitle}</h2>
+    <div>
+      <p>${u.ctaText}</p>
+      <div class="btn-row">
+        <a class="btn btn-light" href="${path("rdv", lang)}">${u.ctaRdv}</a>
+        <a class="link-arrow" href="${path("contact", lang)}">${u.ctaContact}</a>
+      </div>
     </div>
   </div>
 </section>`;
 }
-
 function pageHero(lang, key, p, crumbs = []) {
   const u = CONTENT[lang].ui;
   const items = [`<li><a href="${path("home", lang)}">${u.home}</a></li>`, ...crumbs, `<li aria-current="page">${p.h1}</li>`];
   return `
-<div class="page-hero on-dark">
+<div class="page-hero">
   <div class="container">
     <nav class="breadcrumb" aria-label="${esc(u.breadcrumb)}"><ol>${items.join("")}</ol></nav>
     ${p.eyebrow ? `<p class="eyebrow">${p.eyebrow}</p>` : ""}
@@ -360,87 +355,59 @@ function renderHome(lang) {
   const c = CONTENT[lang];
   const p = c.pages.home;
   const u = c.ui;
-  const [h1Main, ...rest] = p.h1.split(/[,،]\s*/);
-  const tiles = SERVICES.map(
-    (s) => `
-        <li><a class="tile" href="${path(s.key, lang)}">
-          ${icon(s.icon, "tile-icon")}
-          <span class="tile-title">${c.pages[s.key].h1}</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">${c.pages[s.key].summary}</span>
-        </a></li>`
+  const index = SERVICES.map(
+    (s, i) => `
+          <li><a href="${path(s.key, lang)}">
+            <span class="index-num">${String(i + 1).padStart(2, "0")}</span>
+            <span class="index-body"><span class="index-title">${c.pages[s.key].h1}</span><span class="index-text">${c.pages[s.key].summary}</span></span>
+          </a></li>`
   ).join("");
-  const values = p.values.map((v) => `<article><h3>${v.title}</h3><p>${v.text}</p></article>`).join("");
-  const body = `
-<section class="hero on-dark">
-  <div class="container">
-    <p class="overline">${p.eyebrow}</p>
-    <h1>${h1Main}${rest.length ? `<span class="accent">${rest.join(", ")}</span>` : ""}</h1>
-    <p class="lead">${p.lead}</p>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="${path("rdv", lang)}">${u.ctaRdv}</a>
-      <a class="btn btn-outline" href="#demarches">${p.ctaServices}</a>
-    </div>
-    <p class="langs"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p>
-  </div>
-</section>
-
-<div class="picker-wrap" id="demarches">
-  <div class="container">
-    <section class="picker" aria-labelledby="services-title">
-      <div class="picker-head">
-        <h2 id="services-title">${p.servicesTitle}</h2>
-        <p>${p.servicesText}</p>
-      </div>
-      <ul class="picker-grid">${tiles}
-      </ul>
-      <p class="picker-foot">${u.pickQuestion} <a href="tel:${SITE.phoneE164}"><span class="todo" dir="ltr">${SITE.phoneDisplay}</span></a></p>
-    </section>
-  </div>
-</div>
-
-<section class="section" aria-labelledby="steps-title">
-  <div class="container">
-    <div class="section-title"><h2 id="steps-title">${p.stepsTitle}</h2></div>
-    <ol class="steps">${p.steps.map((s) => `<li><h3>${s.title}</h3><p>${s.text}</p></li>`).join("")}</ol>
-  </div>
-</section>
-
-<section class="section section-navy on-dark" aria-labelledby="scope-title">
-  <div class="container">
-    <div class="section-title">
-      <p class="label">${p.scopeEyebrow}</p>
-      <h2 id="scope-title">${p.scopeTitle}</h2>
-      <p>${p.scopeText}</p>
-    </div>
-    <div class="scope">
-      <div><h3>${u.svc.do}</h3>${list(p.do)}</div>
-      <div><h3>${u.svc.dont}</h3>${list(p.dont, "rule-list is-no")}</div>
-    </div>
-    <div class="free-note"><p><strong>${p.freeTitle}</strong>${p.freeText}</p></div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="values-title">
-  <div class="container">
-    <div class="section-title"><p class="label">${p.valuesEyebrow}</p><h2 id="values-title">${p.valuesTitle}</h2></div>
-    <div class="values">${values}</div>
-  </div>
-</section>
-
-<section class="section section-grey" aria-labelledby="lang-title">
-  <div class="container lang-band">
-    <p class="trio" aria-hidden="true"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p>
-    <div>
-      <h2 id="lang-title">${p.langTitle}</h2>
-      <p>${p.langText}</p>
-      <p><a href="${path("traduction", lang)}">${p.langLink}</a></p>
-    </div>
+  const row = (id, title, intro, content, cls = "") => `
+<section class="row${cls}" aria-labelledby="${id}">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="${id}">${title}</h2>${intro ? `<p>${intro}</p>` : ""}</div>
+    <div class="row-body">${content}</div>
   </div>
 </section>`;
+  const steps = `<ol class="steps">${p.steps.map((s, i) => `<li><span class="step-label">${u.step} ${i + 1}</span><h3>${s.title}</h3><p>${s.text}</p></li>`).join("")}</ol>`;
+  const scope = `<div class="scope">
+        <div><h3 class="col-label">${u.svc.do}</h3>${list(p.do)}</div>
+        <div><h3 class="col-label">${u.svc.dont}</h3>${list(p.dont, "rule-list is-no")}</div>
+      </div>`;
+  const values = `<dl class="values">${p.values.map((v) => `<div><dt>${v.title}</dt><dd>${v.text}</dd></div>`).join("")}</dl>`;
+  const langs = `<p class="trio"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p><p>${p.langText}</p><p><a class="link-arrow" href="${path("traduction", lang)}">${p.langLink}</a></p>`;
+  const body = `
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-main">
+      <p class="kicker">${p.eyebrow}</p>
+      <h1>${p.h1}</h1>
+      <p class="lead">${p.lead}</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="${path("rdv", lang)}">${u.ctaRdv}</a>
+        <a class="link-arrow" href="${path("tarifs", lang)}">${c.pages.tarifs.h1}</a>
+      </div>
+    </div>
+    <nav class="index" id="demarches" aria-labelledby="index-title">
+      <h2 id="index-title">${p.servicesTitle}</h2>
+      <ol>${index}
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="statement on-dark" aria-labelledby="free-title">
+  <div class="container statement-grid">
+    <h2 id="free-title">${p.freeTitle}</h2>
+    <p>${p.freeText}</p>
+  </div>
+</section>
+${row("steps-title", p.stepsTitle, "", steps)}
+${row("scope-title", p.scopeTitle, p.scopeText, scope)}
+${row("values-title", p.valuesTitle, "", values)}
+${row("lang-title", p.langTitle, "", langs)}`;
   return layout(lang, "home", p, body);
 }
-
 function renderService(lang, key) {
   const c = CONTENT[lang];
   const p = c.pages[key];
@@ -659,7 +626,7 @@ function render404() {
 <body>
 ${header("fr", "home")}
 <main id="contenu" tabindex="-1">
-<div class="page-hero on-dark"><div class="container"><p class="label">404</p><h1>Page introuvable</h1></div></div>
+<div class="page-hero"><div class="container"><p class="label">404</p><h1>Page introuvable</h1></div></div>
 <section class="section"><div class="container cases">${blocks}</div></section>
 </main>
 ${footer("fr")}

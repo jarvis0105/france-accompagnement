@@ -20,7 +20,7 @@
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" href="/assets/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/style.css">
   <script src="/assets/js/main.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"France Accompagnement","slogan":"Vos démarches en France, notre accompagnement à chaque étape","description":"Cabinet privé d'assistance administrative pour les personnes étrangères en France : dossiers, plateformes en ligne, rendez-vous, courriers. En français, arabe et anglais.","url":"https://domaine-a-definir.example/","inLanguage":"fr","availableLanguage":["fr","ar","en"],"areaServed":{"@type":"Country","name":"France"},"knowsAbout":["Séjour en France","Naturalisation","Regroupement familial","CAF et CPAM","Logement","Emploi et intégration","Traduction et interprétariat"]}</script>
@@ -32,156 +32,129 @@
   <div class="container"><p><strong>Service privé, indépendant de l'administration.</strong> Les démarches officielles sont gratuites sur les sites de l'État (ex. <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener">administration-etrangers-en-france.interieur.gouv.fr</a>).</p></div>
 </div>
 <header class="site-header">
-  <div class="header-top">
-    <div class="container">
-      <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France Accompagnement</span><span class="wordmark-tag">Assistance administrative</span></a>
-      <div class="header-actions">
-        <a class="pill" href="tel:+33199000000"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a11 11 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a>
-        <a class="pill pill-gold" href="/rendez-vous">Prendre rendez-vous</a>
-      </div>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"></span>Menu</button>
-    </div>
-  </div>
-  <div class="header-nav on-dark" id="primary-nav">
-    <nav class="container" aria-label="Navigation principale">
-      <ul class="nav-list">
-        <li><details class="nav-services"><summary>Démarches</summary><ul><li><a href="/sejour-en-france">Séjour en France</a></li><li><a href="/naturalisation">Naturalisation</a></li><li><a href="/regroupement-familial">Regroupement familial</a></li><li><a href="/caf-cpam">CAF et CPAM</a></li><li><a href="/logement">Logement</a></li><li><a href="/emploi-integration">Emploi et intégration</a></li><li><a href="/traduction-interpretariat">Traduction et interprétariat</a></li></ul></details></li>
-        <li><a href="/tarifs">Nos tarifs</a></li>
-        <li><a href="/qui-sommes-nous">Qui sommes-nous</a></li>
-        <li><a href="/rendez-vous">Prendre rendez-vous</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
+  <div class="container header-inner">
+    <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">Assistance administrative</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu<span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    <div class="primary-nav" id="primary-nav">
+      <nav aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><details class="nav-services"><summary>Démarches</summary><ul><li><a href="/sejour-en-france">Séjour en France</a></li><li><a href="/naturalisation">Naturalisation</a></li><li><a href="/regroupement-familial">Regroupement familial</a></li><li><a href="/caf-cpam">CAF et CPAM</a></li><li><a href="/logement">Logement</a></li><li><a href="/emploi-integration">Emploi et intégration</a></li><li><a href="/traduction-interpretariat">Traduction et interprétariat</a></li></ul></details></li>
+          <li><a href="/tarifs">Nos tarifs</a></li>
+          <li><a href="/qui-sommes-nous">Qui sommes-nous</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
       <ul class="lang-switch" aria-label="Choisir la langue"><li><a href="/" hreflang="fr" lang="fr" aria-label="Français" aria-current="true">FR</a></li><li><a href="/ar" hreflang="ar" lang="ar" aria-label="العربية">عربي</a></li><li><a href="/en" hreflang="en" lang="en" aria-label="English">EN</a></li></ul>
-    </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="/rendez-vous">Prendre rendez-vous</a>
+    </div>
   </div>
 </header>
 <main id="contenu" tabindex="-1">
 
-<section class="hero on-dark">
-  <div class="container">
-    <p class="overline">Assistance administrative privée</p>
-    <h1>Vos démarches en France<span class="accent">notre accompagnement à chaque étape</span></h1>
-    <p class="lead">Titre de séjour, naturalisation, regroupement familial, CAF, CPAM, logement : nous vous aidons à comprendre ce qui est demandé, à réunir un dossier complet et à utiliser les plateformes en ligne, en français, en arabe ou en anglais.</p>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="/rendez-vous">Prendre rendez-vous</a>
-      <a class="btn btn-outline" href="#demarches">Voir les démarches</a>
-    </div>
-    <p class="langs"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p>
-  </div>
-</section>
-
-<div class="picker-wrap" id="demarches">
-  <div class="container">
-    <section class="picker" aria-labelledby="services-title">
-      <div class="picker-head">
-        <h2 id="services-title">Les démarches que nous accompagnons</h2>
-        <p>Chaque page précise à qui s'adresse l'accompagnement, ce que nous faisons et ce qui relève d'autres professionnels.</p>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-main">
+      <p class="kicker">Assistance administrative privée</p>
+      <h1>Vos démarches en France, notre accompagnement à chaque étape</h1>
+      <p class="lead">Titre de séjour, naturalisation, regroupement familial, CAF, CPAM, logement : nous vous aidons à comprendre ce qui est demandé, à réunir un dossier complet et à utiliser les plateformes en ligne, en français, en arabe ou en anglais.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/rendez-vous">Prendre rendez-vous</a>
+        <a class="link-arrow" href="/tarifs">Nos tarifs</a>
       </div>
-      <ul class="picker-grid">
-        <li><a class="tile" href="/sejour-en-france">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="1.5"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M14.5 10h4M14.5 13h3"/></svg>
-          <span class="tile-title">Séjour en France</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">Première demande, renouvellement, changement de statut : préparation et dépôt du dossier.</span>
-        </a></li>
-        <li><a class="tile" href="/naturalisation">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9.5" r="5.5"/><path d="M9 14.2 7.5 21l4.5-2.4L16.5 21 15 14.2"/><path d="m9.8 9.6 1.6 1.6 2.9-3"/></svg>
-          <span class="tile-title">Naturalisation</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">Préparation méthodique du dossier de naturalisation par décret et aide au dépôt en ligne.</span>
-        </a></li>
-        <li><a class="tile" href="/regroupement-familial">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="7.5" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M3.5 19c.4-3.4 2.2-5.3 4.5-5.3s4.1 1.9 4.5 5.3M13 19c.3-2.6 1.6-4.1 3.5-4.1s3.2 1.5 3.5 4.1"/></svg>
-          <span class="tile-title">Regroupement familial</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">Constitution du dossier pour faire venir votre conjoint et vos enfants mineurs.</span>
-        </a></li>
-        <li><a class="tile" href="/caf-cpam">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.3 3 7.7 7 9.5 4-1.8 7-5.2 7-9.5V6l-7-3Z"/><path d="M12 9v6M9 12h6"/></svg>
-          <span class="tile-title">CAF et CPAM</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">Ouverture de droits, espaces en ligne, déclarations et courriers auprès de la CAF et de l'Assurance maladie.</span>
-        </a></li>
-        <li><a class="tile" href="/logement">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3.5 11 8.5-7 8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
-          <span class="tile-title">Logement</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">Demande de logement social, dossier de location et demande d'aide au logement.</span>
-        </a></li>
-        <li><a class="tile" href="/emploi-integration">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="12.5" rx="1.5"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 12.5h18"/></svg>
-          <span class="tile-title">Emploi et intégration</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">France Travail, contrat d'intégration républicaine, reconnaissance de diplômes étrangers.</span>
-        </a></li>
-        <li><a class="tile" href="/traduction-interpretariat">
-          <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h9v7H8l-3 2.5V12H4z"/><path d="M11 15h5l3 2.5V15h1V8h-4"/><path d="M6.5 8.5h4"/></svg>
-          <span class="tile-title">Traduction et interprétariat</span>
-          <svg class="tile-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          <span class="tile-text">Orientation vers un traducteur assermenté pour vos actes et documents officiels.</span>
-        </a></li>
-      </ul>
-      <p class="picker-foot">Une question avant de prendre rendez-vous ? Appelez le <a href="tel:+33199000000"><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a></p>
-    </section>
-  </div>
-</div>
-
-<section class="section" aria-labelledby="steps-title">
-  <div class="container">
-    <div class="section-title"><h2 id="steps-title">Un accompagnement en quatre temps</h2></div>
-    <ol class="steps"><li><h3>Premier échange</h3><p>Nous faisons le point sur votre situation et la démarche concernée.</p></li><li><h3>Liste des pièces</h3><p>Vous recevez une liste claire, établie d'après les sources officielles.</p></li><li><h3>Vérification</h3><p>Nous relisons vos pièces et signalons ce qui manque.</p></li><li><h3>Dépôt et suivi</h3><p>Nous vous aidons à déposer en ligne et à suivre l'avancement.</p></li></ol>
+    </div>
+    <nav class="index" id="demarches" aria-labelledby="index-title">
+      <h2 id="index-title">Les démarches que nous accompagnons</h2>
+      <ol>
+          <li><a href="/sejour-en-france">
+            <span class="index-num">01</span>
+            <span class="index-body"><span class="index-title">Séjour en France</span><span class="index-text">Première demande, renouvellement, changement de statut : préparation et dépôt du dossier.</span></span>
+          </a></li>
+          <li><a href="/naturalisation">
+            <span class="index-num">02</span>
+            <span class="index-body"><span class="index-title">Naturalisation</span><span class="index-text">Préparation méthodique du dossier de naturalisation par décret et aide au dépôt en ligne.</span></span>
+          </a></li>
+          <li><a href="/regroupement-familial">
+            <span class="index-num">03</span>
+            <span class="index-body"><span class="index-title">Regroupement familial</span><span class="index-text">Constitution du dossier pour faire venir votre conjoint et vos enfants mineurs.</span></span>
+          </a></li>
+          <li><a href="/caf-cpam">
+            <span class="index-num">04</span>
+            <span class="index-body"><span class="index-title">CAF et CPAM</span><span class="index-text">Ouverture de droits, espaces en ligne, déclarations et courriers auprès de la CAF et de l'Assurance maladie.</span></span>
+          </a></li>
+          <li><a href="/logement">
+            <span class="index-num">05</span>
+            <span class="index-body"><span class="index-title">Logement</span><span class="index-text">Demande de logement social, dossier de location et demande d'aide au logement.</span></span>
+          </a></li>
+          <li><a href="/emploi-integration">
+            <span class="index-num">06</span>
+            <span class="index-body"><span class="index-title">Emploi et intégration</span><span class="index-text">France Travail, contrat d'intégration républicaine, reconnaissance de diplômes étrangers.</span></span>
+          </a></li>
+          <li><a href="/traduction-interpretariat">
+            <span class="index-num">07</span>
+            <span class="index-body"><span class="index-title">Traduction et interprétariat</span><span class="index-text">Orientation vers un traducteur assermenté pour vos actes et documents officiels.</span></span>
+          </a></li>
+      </ol>
+    </nav>
   </div>
 </section>
 
-<section class="section section-navy on-dark" aria-labelledby="scope-title">
-  <div class="container">
-    <div class="section-title">
-      <p class="label">Un cadre clair</p>
-      <h2 id="scope-title">Une assistance administrative, rien de plus, rien de moins</h2>
-      <p>Nous vous aidons à accomplir vos démarches ; nous ne nous substituons ni à vous, ni à l'administration, ni à un avocat.</p>
-    </div>
-    <div class="scope">
-      <div><h3>Ce que nous faisons</h3><ul class="rule-list"><li>Constitution et vérification de dossiers</li><li>Aide à l'utilisation des plateformes en ligne (ANEF, CAF, ameli, France Travail…)</li><li>Prise de rendez-vous auprès des services concernés</li><li>Rédaction de courriers administratifs</li><li>Explication des étapes telles que décrites par l'administration</li></ul></div>
-      <div><h3>Ce que nous ne faisons pas</h3><ul class="rule-list is-no"><li>Conseil ou consultation juridique, réservés aux avocats et aux professions habilitées</li><li>Représentation devant l'administration ou les juridictions</li><li>Garantie d'obtention d'un titre, d'une nationalité ou d'une prestation</li><li>Intervention pour « accélérer » un dossier</li><li>Traduction assermentée, confiée à un traducteur assermenté</li></ul></div>
-    </div>
-    <div class="free-note"><p><strong>Les démarches officielles sont gratuites</strong>Les téléprocédures de l'État sont accessibles gratuitement, notamment sur <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener">administration-etrangers-en-france.interieur.gouv.fr</a> et <a href="https://www.service-public.fr" rel="noopener">service-public.fr</a>. Nos honoraires rémunèrent uniquement le temps d'accompagnement. Les taxes ou droits de timbre éventuels sont fixés par l'État et distincts de nos honoraires.</p></div>
+<section class="statement on-dark" aria-labelledby="free-title">
+  <div class="container statement-grid">
+    <h2 id="free-title">Les démarches officielles sont gratuites</h2>
+    <p>Les téléprocédures de l'État sont accessibles gratuitement, notamment sur <a href="https://administration-etrangers-en-france.interieur.gouv.fr" rel="noopener">administration-etrangers-en-france.interieur.gouv.fr</a> et <a href="https://www.service-public.fr" rel="noopener">service-public.fr</a>. Nos honoraires rémunèrent uniquement le temps d'accompagnement. Les taxes ou droits de timbre éventuels sont fixés par l'État et distincts de nos honoraires.</p>
   </div>
 </section>
 
-<section class="section" aria-labelledby="values-title">
-  <div class="container">
-    <div class="section-title"><p class="label">Nos engagements</p><h2 id="values-title">Ce qui guide notre travail</h2></div>
-    <div class="values"><article><h3>Confidentialité</h3><p>Vos informations sont traitées avec discrétion et uniquement pour votre demande.</p></article><article><h3>Transparence</h3><p>Le contenu de chaque prestation et son tarif sont présentés avant tout engagement.</p></article><article><h3>Pédagogie</h3><p>Nous expliquons chaque étape pour que vous restiez maître de votre dossier.</p></article><article><h3>Honnêteté</h3><p>La décision appartient toujours à l'administration : nous ne promettons aucun résultat.</p></article></div>
+<section class="row" aria-labelledby="steps-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="steps-title">Un accompagnement en quatre temps</h2></div>
+    <div class="row-body"><ol class="steps"><li><span class="step-label">Étape 1</span><h3>Premier échange</h3><p>Nous faisons le point sur votre situation et la démarche concernée.</p></li><li><span class="step-label">Étape 2</span><h3>Liste des pièces</h3><p>Vous recevez une liste claire, établie d'après les sources officielles.</p></li><li><span class="step-label">Étape 3</span><h3>Vérification</h3><p>Nous relisons vos pièces et signalons ce qui manque.</p></li><li><span class="step-label">Étape 4</span><h3>Dépôt et suivi</h3><p>Nous vous aidons à déposer en ligne et à suivre l'avancement.</p></li></ol></div>
   </div>
 </section>
 
-<section class="section section-grey" aria-labelledby="lang-title">
-  <div class="container lang-band">
-    <p class="trio" aria-hidden="true"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p>
-    <div>
-      <h2 id="lang-title">Un accompagnement dans votre langue</h2>
-      <p>Nous échangeons avec vous en français, en arabe ou en anglais. Lorsque des documents doivent être traduits officiellement, nous vous orientons vers un traducteur assermenté.</p>
-      <p><a href="/traduction-interpretariat">Traduction et interprétariat</a></p>
-    </div>
+<section class="row" aria-labelledby="scope-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="scope-title">Une assistance administrative, rien de plus, rien de moins</h2><p>Nous vous aidons à accomplir vos démarches ; nous ne nous substituons ni à vous, ni à l'administration, ni à un avocat.</p></div>
+    <div class="row-body"><div class="scope">
+        <div><h3 class="col-label">Ce que nous faisons</h3><ul class="rule-list"><li>Constitution et vérification de dossiers</li><li>Aide à l'utilisation des plateformes en ligne (ANEF, CAF, ameli, France Travail…)</li><li>Prise de rendez-vous auprès des services concernés</li><li>Rédaction de courriers administratifs</li><li>Explication des étapes telles que décrites par l'administration</li></ul></div>
+        <div><h3 class="col-label">Ce que nous ne faisons pas</h3><ul class="rule-list is-no"><li>Conseil ou consultation juridique, réservés aux avocats et aux professions habilitées</li><li>Représentation devant l'administration ou les juridictions</li><li>Garantie d'obtention d'un titre, d'une nationalité ou d'une prestation</li><li>Intervention pour « accélérer » un dossier</li><li>Traduction assermentée, confiée à un traducteur assermenté</li></ul></div>
+      </div></div>
+  </div>
+</section>
+
+<section class="row" aria-labelledby="values-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="values-title">Ce qui guide notre travail</h2></div>
+    <div class="row-body"><dl class="values"><div><dt>Confidentialité</dt><dd>Vos informations sont traitées avec discrétion et uniquement pour votre demande.</dd></div><div><dt>Transparence</dt><dd>Le contenu de chaque prestation et son tarif sont présentés avant tout engagement.</dd></div><div><dt>Pédagogie</dt><dd>Nous expliquons chaque étape pour que vous restiez maître de votre dossier.</dd></div><div><dt>Honnêteté</dt><dd>La décision appartient toujours à l'administration : nous ne promettons aucun résultat.</dd></div></dl></div>
+  </div>
+</section>
+
+<section class="row" aria-labelledby="lang-title">
+  <div class="container row-grid">
+    <div class="row-head"><h2 id="lang-title">Un accompagnement dans votre langue</h2></div>
+    <div class="row-body"><p class="trio"><span lang="fr">Français</span><span lang="ar">العربية</span><span lang="en">English</span></p><p>Nous échangeons avec vous en français, en arabe ou en anglais. Lorsque des documents doivent être traduits officiellement, nous vous orientons vers un traducteur assermenté.</p><p><a class="link-arrow" href="/traduction-interpretariat">Traduction et interprétariat</a></p></div>
   </div>
 </section>
 </main>
 
-<section class="cta-band" aria-labelledby="cta-title">
+<section class="cta-band on-dark" aria-labelledby="cta-title">
   <div class="container">
-    <div><h2 id="cta-title">Parlons de votre démarche</h2><p>Décrivez votre situation : nous vous indiquons si et comment nous pouvons vous aider.</p></div>
-    <div class="btn-row">
-      <a class="btn btn-gold" href="/rendez-vous">Prendre rendez-vous</a>
-      <a class="btn btn-outline" href="/contact">Nous écrire</a>
+    <h2 id="cta-title">Parlons de votre démarche</h2>
+    <div>
+      <p>Décrivez votre situation : nous vous indiquons si et comment nous pouvons vous aider.</p>
+      <div class="btn-row">
+        <a class="btn btn-light" href="/rendez-vous">Prendre rendez-vous</a>
+        <a class="link-arrow" href="/contact">Nous écrire</a>
+      </div>
     </div>
   </div>
 </section>
 
-<footer class="site-footer on-dark">
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France Accompagnement</span><span class="wordmark-tag">Assistance administrative</span></a>
+        <a class="wordmark " href="/" aria-label="France Accompagnement — Accueil"><span class="wordmark-name">France <span>Accompagnement</span></span><span class="wordmark-tag">Assistance administrative</span></a>
         <p>Vos démarches en France, notre accompagnement à chaque étape</p>
         <div class="contact-methods">
           <div class="contact-line"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.6 3.5h2.6l1.3 4-1.9 1.3a11 11 0 0 0 6.6 6.6l1.3-1.9 4 1.3v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg><a class="" href="tel:+33199000000"><span class="todo" dir="ltr">+33 1 99 00 00 00</span></a></div>

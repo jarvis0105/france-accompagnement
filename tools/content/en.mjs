@@ -53,6 +53,7 @@ export default {
     notFoundTitle: "This page does not exist",
     notFoundText: "The address may be incorrect or the page may have moved.",
     backHome: "Back to home page",
+    step: "Step",
     pickQuestion: "A question before booking? Call",
     svc: {
       audience: "Who is this support for?",
@@ -476,7 +477,7 @@ export default {
 <h2>Professional insurance</h2>
 <p>${todo("Insurer and geographical coverage of the professional liability insurance, if applicable")}</p>
 <h2>Intellectual property</h2>
-<p>The texts, layout and graphic elements of this website are protected. Any reproduction without permission is prohibited. The typefaces used (Source Serif 4, Source Sans 3, Noto Naskh Arabic, Noto Sans Arabic) are distributed under the SIL Open Font License 1.1.</p>
+<p>The texts, layout and graphic elements of this website are protected. Any reproduction without permission is prohibited. The typefaces used (Newsreader, IBM Plex Sans, IBM Plex Sans Arabic, Noto Naskh Arabic) are distributed under the SIL Open Font License 1.1.</p>
 <h2>Liability</h2>
 <p>The information published on this website is general and may change. It does not replace the information on official websites or personalised legal advice.</p>
 <h2>External links</h2>
