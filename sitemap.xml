@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://domaine-a-definir.example/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/sejour-en-france</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/sejour-en-france"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/residence-permits"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/residence-permits"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/sejour-en-france"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/residence-permits</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/sejour-en-france"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/residence-permits"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/residence-permits"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/sejour-en-france"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/residence-permits</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/sejour-en-france"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/residence-permits"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/residence-permits"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/sejour-en-france"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/naturalisation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/naturalisation"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/naturalisation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/naturalisation"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/naturalisation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/naturalisation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/naturalisation"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/regroupement-familial</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/regroupement-familial"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/family-reunification"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/family-reunification"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/regroupement-familial"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/family-reunification</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/regroupement-familial"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/family-reunification"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/family-reunification"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/regroupement-familial"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/family-reunification</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/regroupement-familial"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/family-reunification"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/family-reunification"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/regroupement-familial"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/caf-cpam</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/caf-cpam"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/caf-cpam</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/caf-cpam"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/caf-cpam</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/caf-cpam"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/caf-cpam"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/logement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/logement"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/housing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/housing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/logement"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/housing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/logement"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/housing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/housing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/logement"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/housing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/logement"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/housing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/housing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/logement"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/emploi-integration</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/emploi-integration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/employment-integration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/employment-integration"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/emploi-integration"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/employment-integration</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/emploi-integration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/employment-integration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/employment-integration"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/emploi-integration"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/employment-integration</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/emploi-integration"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/employment-integration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/employment-integration"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/emploi-integration"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/traduction-interpretariat</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/traduction-interpretariat"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/translation-interpreting"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/translation-interpreting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/traduction-interpretariat"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/translation-interpreting</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/traduction-interpretariat"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/translation-interpreting"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/translation-interpreting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/traduction-interpretariat"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/translation-interpreting</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/traduction-interpretariat"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/translation-interpreting"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/translation-interpreting"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/traduction-interpretariat"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/tarifs</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/tarifs"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/tarifs"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/tarifs"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/tarifs"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/tarifs"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/pricing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/pricing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/tarifs"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/qui-sommes-nous</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/qui-sommes-nous"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/qui-sommes-nous"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/qui-sommes-nous"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/qui-sommes-nous"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/qui-sommes-nous"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/qui-sommes-nous"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/rendez-vous</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/rendez-vous"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/appointment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/appointment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/rendez-vous"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/appointment</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/rendez-vous"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/appointment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/appointment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/rendez-vous"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/appointment</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/rendez-vous"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/appointment"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/appointment"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/rendez-vous"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/contact"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/contact"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/contact"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/contact"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/mentions-legales"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/legal-notice</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/mentions-legales"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/legal-notice</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/legal-notice"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/mentions-legales"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/confidentialite"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/confidentialite"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/confidentialite"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/cgv</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/cgv"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/cgv"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/ar/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/cgv"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/cgv"/>
+  </url>
+  <url>
+    <loc>https://domaine-a-definir.example/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domaine-a-definir.example/cgv"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://domaine-a-definir.example/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domaine-a-definir.example/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domaine-a-definir.example/cgv"/>
+  </url>
+</urlset>
